@@ -12,9 +12,15 @@ This is the title window that appears when the game starts.
 # Load scene(scenes 2)
 This is a scene where you can load saved games.
 
-# Carton Scene(Scenes 3)]
+# Carton Scene(Scenes 3)
 This is a scene where a cartoon image is played when the game is initially launched.
 
 # Scenes 4
+- 마차에서 내려서 의상실로 들어가는 씬입니다.
+- 게임 시작시 카툰 씬을 지나고부터 시작됩니다. 
+
 # Scenes 5
+- 의상실 튜토리얼 씬입니다.
+
 # Scenes 6
+- 의상 제작 튜토리얼 씬입니다.
