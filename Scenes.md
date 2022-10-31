@@ -1,7 +1,7 @@
 - [Title Scene(Scenes 1)](#title-scenescenes-1)
 - [Load Scene(Scenes 2)](#load-scenescenes-2)
 - [Carton Scene(Scenes 3)](#carton-scenescenes-3)
-- [Scenes 4](#scenes-4)
+- [Scenes 4](#first-enter-scenescenes-4)
 - [Scenes 5](#scenes-5)
 - [Scenes 6](#scenes-6)
 
