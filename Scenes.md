@@ -4,6 +4,8 @@
 - [First Enter Scene (Scenes 4)](#first-enter-scenescenes-4)
 - [Inner Interaction Tutorial Scene (Scenes 5)](#inner-interaction-tutorial-scenescenes-5)
 - [Make Tutorial Scene (Scenes 6)](#make-tutorial-scenescenes-6)
+- [Rewards Tutorial Scene (Scenes 7)](#rewards-tutorial-scenescenes-7)
+- [Sleep Tutorial Scene (Scenes 8)](#sleep-tutorial-scenescenes-8)
 
 
 # Title scene(scenes 1)
@@ -24,3 +26,9 @@ This is a scene where a cartoon image is played when the game is initially launc
 
 # Make Tutorial Scene (Scenes 6)
 - 의상 제작 튜토리얼 씬입니다.
+
+# Rewards Tutorial Scene (Scenes 7)
+- 보상 튜토리얼 씬입니다.
+
+# Sleep Tutorial Scene (Scenes 8)
+- 잠들기 튜토리얼 씬입니다.
