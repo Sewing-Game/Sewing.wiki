@@ -27,8 +27,5 @@ This is a scene where a cartoon image is played when the game is initially launc
 # Make Tutorial Scene (Scenes 6)
 - 의상 제작 튜토리얼 씬입니다.
 
-# Rewards Tutorial Scene (Scenes 7)
-- 보상 튜토리얼 씬입니다.
-
-# Sleep Tutorial Scene (Scenes 8)
-- 잠들기 튜토리얼 씬입니다.
+# Scenes 7
+- 의상 제작 후 부터 잠들때 까지의 씬입니다. 
