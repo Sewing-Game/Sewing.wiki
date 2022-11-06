@@ -4,8 +4,7 @@
 - [First Enter Scene (Scenes 4)](#first-enter-scenescenes-4)
 - [Inner Interaction Tutorial Scene (Scenes 5)](#inner-interaction-tutorial-scenescenes-5)
 - [Make Tutorial Scene (Scenes 6)](#make-tutorial-scenescenes-6)
-- [Rewards Tutorial Scene (Scenes 7)](#rewards-tutorial-scenescenes-7)
-- [Sleep Tutorial Scene (Scenes 8)](#sleep-tutorial-scenescenes-8)
+- [Scenes 7](#scenes-7)
 
 
 # Title scene(scenes 1)
